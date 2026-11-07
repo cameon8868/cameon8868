@@ -60,6 +60,8 @@ I'm a **full-stack developer** with a focus on **cybersecurity**. I build web ap
   </a>
 </p>
 
+*You can view the solutions to the problems [here](https://github.com/cameon8868/leetcode.git)*
+
 ## 📊 Codeforces stats
 
 <p align="center">
@@ -69,11 +71,15 @@ I'm a **full-stack developer** with a focus on **cybersecurity**. I build web ap
   </a>
 </p>
 
+*You can view the solutions to the problems [here](https://github.com/cameon8868/codeforces.git)*
+
 # 🕵️ TryHackMe
 <p align="center">
   <a href="https://tryhackme.com/p/cammeonn">
     <img src="https://cdn-images.tryhackme.com/public-profile/cammeonn/badge-dark-00d3c2111cf9.png" alt="cammeonn's TryHackMe badge." width="400">
   </a>
 </p>
+
+*You can view the solutions to the problems [here](https://github.com/cameon8868/TryHackMe.git)*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,100:0f2027&height=120&section=footer" width="100%" />
