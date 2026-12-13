@@ -75,8 +75,8 @@ I'm a **full-stack developer** with a focus on **cybersecurity**. I build web ap
 
 # 🕵️ TryHackMe
 <p align="center">
-  <a href="https://tryhackme.com/p/cammeonn">
-    <img src="https://cdn-images.tryhackme.com/public-profile/cammeonn/badge-dark-00d3c2111cf9.png" alt="cammeonn's TryHackMe badge." width="400">
+  <a href="https://tryhackme.com/p/ggca">
+    <img src="https://cdn-images.tryhackme.com/public-profile/ggca/badge-dark-2d95dcd2c8cf.png" alt="ggca's TryHackMe badge." width="400">
   </a>
 </p>
 
