@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/LeetCode-cameon8868-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
   <a href="https://tryhackme.com/p/ggca">
-    <img src="https://img.shields.io/badge/TryHackMe-cammeonn-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
+    <img src="https://img.shields.io/badge/TryHackMe-ggca-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
   </a>
   <a href="https://codeforces.com/profile/ggca">
     <img src="https://img.shields.io/badge/Codeforces-ggca-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
