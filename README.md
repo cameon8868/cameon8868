@@ -38,7 +38,7 @@ I'm a **full-stack developer** with a focus on **cybersecurity**. I build web ap
 - Web application security (OWASP Top 10)
 - Penetration testing & vulnerability research
 - Secure coding practices & code review
-- CTFs and hands-on labs: [TryHackMe](https://tryhackme.com/p/cammeonn), Hack The Box
+- CTFs and hands-on labs: TryHackMe, HackTheBox
 
 ## 🚀 Featured projects
 
