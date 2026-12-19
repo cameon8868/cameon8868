@@ -74,9 +74,11 @@ I'm a **full-stack developer** with a focus on **cybersecurity**. I build web ap
 *You can view the solutions to the problems [here](https://github.com/cameon8868/codeforces.git)*
 
 # 🕵️ TryHackMe
-<a href="https://tryhackme.com/p/ggca">
-  <img src="assets/tryhackme-badge.png" width="400" alt="TryHackMe badge">
-</a>
+<p>
+  <a href="https://tryhackme.com/p/ggca">
+  <img src="https://cdn-images.tryhackme.com/public-profile/ggca/badge-dark-0cd9a5a3c2a1.png" alt="ggca's TryHackMe badge." width="400">
+  </a>
+</p>
 
 *You can view the solutions to the problems [here](https://github.com/cameon8868/TryHackMe.git)*
 
