@@ -2,7 +2,7 @@ name: Update TryHackMe badge
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # каждые 6 часов
+    - cron: "0 */6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -10,48 +10,24 @@ permissions:
 
 jobs:
   update-badge:
-    runs-on: ubuntu-latest
+    runs-on: self-hosted
+    defaults:
+      run:
+        shell: bash
     env:
       THM_USER_PUBLIC_ID: ${{ secrets.THM_USER_PUBLIC_ID }}
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-
       - name: Install Playwright
         run: |
           npm install --no-save playwright
-          npx playwright install --with-deps chromium
+          npx playwright install chromium
 
       - name: Screenshot badge
         run: |
           mkdir -p assets
-          cat > shot.js <<'EOF'
-          const { chromium } = require('playwright');
-          (async () => {
-            const url = `https://tryhackme.com/api/v2/badges/public-profile?userPublicId=${process.env.THM_USER_PUBLIC_ID}&theme=dark`;
-            const browser = await chromium.launch();
-            const page = await browser.newPage({
-              viewport: { width: 400, height: 172 },
-              deviceScaleFactor: 2,
-            });
-            await page.goto(url, { waitUntil: 'networkidle' });
-            await page.waitForTimeout(1500);
-
-            const text = await page.textContent('body');
-            if (/Security Checkpoint|Failed to verify/i.test(text)) {
-              console.error('Blocked by bot protection, badge not updated');
-              process.exit(1);
-            }
-
-            await page.screenshot({ path: 'assets/tryhackme-badge.png' });
-            await browser.close();
-          })();
-          EOF
-          node shot.js
-          rm shot.js
+          node scripts/thm-badge.js
 
       - name: Commit changes
         run: |
