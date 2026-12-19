@@ -2,8 +2,8 @@ name: Update TryHackMe badge
 
 on:
   schedule:
-    - cron: "0 6 * * *"   # каждый день в 06:00 UTC
-  workflow_dispatch:       # ручной запуск
+    - cron: "0 */6 * * *"   # каждые 6 часов
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -12,8 +12,7 @@ jobs:
   update-badge:
     runs-on: ubuntu-latest
     env:
-      THM_TOKEN: 7a042aa9a99c5af68fd5e434f86fdc1dab7cb6cc67397429903cfaeed075b84ed60a0ae1b55a70753577ef3fd3821fae
-      THM_THEME: dark
+      THM_USER_PUBLIC_ID: ${{ secrets.THM_USER_PUBLIC_ID }}
     steps:
       - uses: actions/checkout@v4
 
@@ -32,7 +31,7 @@ jobs:
           cat > shot.js <<'EOF'
           const { chromium } = require('playwright');
           (async () => {
-            const url = `https://tryhackme.com/badge/t/${process.env.THM_TOKEN}/embed?theme=${process.env.THM_THEME}`;
+            const url = `https://tryhackme.com/api/v2/badges/public-profile?userPublicId=${process.env.THM_USER_PUBLIC_ID}&theme=dark`;
             const browser = await chromium.launch();
             const page = await browser.newPage({
               viewport: { width: 400, height: 172 },
@@ -40,10 +39,14 @@ jobs:
             });
             await page.goto(url, { waitUntil: 'networkidle' });
             await page.waitForTimeout(1500);
-            await page.screenshot({
-              path: 'assets/tryhackme-badge.png',
-              omitBackground: true,
-            });
+
+            const text = await page.textContent('body');
+            if (/Security Checkpoint|Failed to verify/i.test(text)) {
+              console.error('Blocked by bot protection, badge not updated');
+              process.exit(1);
+            }
+
+            await page.screenshot({ path: 'assets/tryhackme-badge.png' });
             await browser.close();
           })();
           EOF
