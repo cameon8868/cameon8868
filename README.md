@@ -52,6 +52,8 @@ I'm a **full-stack developer** with a focus on **cybersecurity**. I build web ap
 
 <p align="center"><img src="https://streak-stats.demolab.com/?user=cameon8868&theme=radical&hide_border=true" /></p>
 
+<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=cameon8868&theme=blueberry&hide_border=false&include_all_commits=false&count_private=false"></p>
+
 ## 🧩 LeetCode stats
 
 <p align="center">
