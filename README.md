@@ -51,8 +51,28 @@ I'm a **full-stack developer** interested in **cybersecurity**. I build web appl
 
 <p align="center">
   <a href="https://github.com/cameon8868/web_cybersecurity">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=cameon8868&repo=web_cybersecurity&theme=blueberry&hide_border=false" alt="web_cybersecurity repository card" />
+    <img
+      src="https://github-readme-stats.vercel.app/api/pin/?username=cameon8868&repo=web_cybersecurity&theme=blueberry&hide_border=false"
+      alt="web_cybersecurity repository card"
+    />
   </a>
+</p>
+
+<p align="center">
+  <strong>A full-stack app for cybersecurity notes, CTF write-ups, and knowledge checks.</strong>
+  <br />
+  My main project, built with a focus on web development and application security.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white" alt="Thymeleaf" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/cameon8868/web_cybersecurity"><strong>Explore the project →</strong></a>
 </p>
 
 ## 📊 GitHub stats
