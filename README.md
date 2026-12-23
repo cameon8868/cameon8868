@@ -1,87 +1,98 @@
 <h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:00ff9c&height=200&section=header&text=Cameon&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Cybersecurity&descAlignY=58&descSize=18" width="100%" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:00ff9c&height=200&section=header&text=Cameon&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Cybersecurity&descAlignY=58&descSize=18"
+    width="100%"
+    alt="Cameon — Full-Stack Developer and Cybersecurity"
+  />
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF9C&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;Cybersecurity+Enthusiast;Building+secure+software" alt="Typing SVG" />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF9C&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;Cybersecurity+Enthusiast;Building+secure+software"
+    alt="Full-Stack Developer · Cybersecurity Enthusiast · Building secure software"
+  />
 </p>
 
 <p align="center">
   <a href="https://leetcode.com/u/cameon8868/">
-    <img src="https://img.shields.io/badge/LeetCode-cameon8868-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LeetCode-cameon8868-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode: cameon8868" />
   </a>
   <a href="https://tryhackme.com/p/ggca">
-    <img src="https://img.shields.io/badge/TryHackMe-ggca-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
+    <img src="https://img.shields.io/badge/TryHackMe-ggca-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe: ggca" />
   </a>
   <a href="https://codeforces.com/profile/ggca">
-    <img src="https://img.shields.io/badge/Codeforces-ggca-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
+    <img src="https://img.shields.io/badge/Codeforces-ggca-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces: ggca" />
   </a>
 </p>
 
 ## 👋 About me
 
-I'm a **full-stack developer** with a focus on **cybersecurity**. I build web applications from database to UI, and I make sure they're secure by design, not by accident.
+I'm a **full-stack developer** interested in **cybersecurity**. I build web applications from database to UI, with security in mind from the start.
 
-- 🔐 Interested in application security, pentesting, and secure architecture
+- 🔐 Interested in application security, penetration testing, and secure architecture
 - 🌐 Learning to build web apps with security in mind
-- 📚 Currently learning: computer networking, CTFs, penetration testing and web development
-- 📫 Reach me: [email](mailto:cammeonn@gmail.com)
+- 📚 Currently learning networking, web development, and penetration testing
+- 📫 Reach me at [cammeonn@gmail.com](mailto:cammeonn@gmail.com)
 
 ## 🛠️ Tech stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,js,nodejs,cpp,py,postgres,linux,obsidian,git,html,css,kali,docker,powershell,vscode,qt&perline=8" />
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,nodejs,cpp,py,postgres,linux,obsidian,git,html,css,kali,docker,powershell,vscode,qt&perline=8" alt="Java, JavaScript, Node.js, C++, Python, PostgreSQL, Linux, Obsidian, Git, HTML, CSS, Kali Linux, Docker, PowerShell, VS Code, and Qt" />
 </p>
 
-## 🔒 Security focus
+## 🔒 Security interests
 
-- Web application security (OWASP Top 10)
-- Penetration testing & vulnerability research
-- Secure coding practices & code review
-- CTFs and hands-on labs: TryHackMe, HackTheBox
+- Web application security and the OWASP Top 10
+- Penetration testing and vulnerability research
+- Secure coding and code review
+- CTFs and hands-on labs on TryHackMe and Hack The Box
 
-## 🚀 Featured projects
+## 🚀 Featured project
 
 <p align="center">
   <a href="https://github.com/cameon8868/web_cybersecurity">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=cameon8868&repo=web_cybersecurity&theme=radical&hide_border=true" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=cameon8868&repo=web_cybersecurity&theme=blueberry&hide_border=false" alt="web_cybersecurity repository card" />
   </a>
 </p>
 
 ## 📊 GitHub stats
 
-<p align="center"><img src="https://streak-stats.demolab.com/?user=cameon8868&theme=radical&hide_border=true" /></p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=cameon8868&theme=blueberry&hide_border=false" alt="GitHub contribution streak" />
+  <br />
+  <img src="https://github-readme-stats.vercel.app/api?username=cameon8868&theme=blueberry&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub statistics" />
+</p>
 
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=cameon8868&theme=blueberry&hide_border=false&include_all_commits=false&count_private=false"></p>
-
-## 🧩 LeetCode stats
+## 🧩 LeetCode
 
 <p align="center">
   <a href="https://leetcode.com/u/cameon8868/">
-    <img src="https://leetcard.jacoblin.cool/cameon8868?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
+    <img src="https://leetcard.jacoblin.cool/cameon8868?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode statistics and activity heatmap" />
   </a>
 </p>
 
-*You can view the solutions to the problems [here](https://github.com/cameon8868/leetcode.git)*
+[View my LeetCode solutions](https://github.com/cameon8868/leetcode)
 
-## 📊 Codeforces stats
+## 📊 Codeforces
 
 <p align="center">
   <a href="https://codeforces.com/profile/ggca">
-    <img src="https://cp-insights-three.vercel.app/api/profile?handle=ggca&theme=dark&heatmap=true&problemBarGraph=true" width="750" />
-    <img src="https://codeforces-stats-vlx.vercel.app/api/graph?username=ggca&theme=dark" width="750" />
+    <img src="https://cp-insights-three.vercel.app/api/profile?handle=ggca&theme=dark&heatmap=true&problemBarGraph=true" width="750" alt="Codeforces profile, activity heatmap, and problem breakdown" />
+    <br />
+    <img src="https://codeforces-stats-vlx.vercel.app/api/graph?username=ggca&theme=dark" width="750" alt="Codeforces rating graph" />
   </a>
 </p>
 
-*You can view the solutions to the problems [here](https://github.com/cameon8868/codeforces.git)*
+[View my Codeforces solutions](https://github.com/cameon8868/codeforces)
 
-# 🕵️ TryHackMe
+## 🕵️ TryHackMe
+
 <p align="center">
   <a href="https://tryhackme.com/p/ggca">
-  <img src="https://cdn-images.tryhackme.com/public-profile/ggca/badge-dark-0cd9a5a3c2a1.png" alt="ggca's TryHackMe badge." width="400">
+    <img src="https://cdn-images.tryhackme.com/public-profile/ggca/badge-dark-0cd9a5a3c2a1.png" alt="TryHackMe badge for ggca" width="400" />
   </a>
 </p>
 
-*You can view the solutions to the problems [here](https://github.com/cameon8868/TryHackMe.git)*
+[View my TryHackMe solutions](https://github.com/cameon8868/TryHackMe)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,100:0f2027&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,100:0f2027&height=120&section=footer" width="100%" alt="" />
