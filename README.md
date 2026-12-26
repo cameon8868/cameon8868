@@ -113,6 +113,12 @@ I'm a **full-stack developer** interested in **cybersecurity**. I build web appl
   </a>
 </p>
 
+<p align="center">
+  <a href="https://tryhackme.com/p/cammeonn">
+    <img src="https://cdn-images.tryhackme.com/public-profile/cammeonn/badge-dark-e27c914820bf.png" alt="cammeonn's TryHackMe badge." width="400">
+  </a>
+</p>
+
 [View my TryHackMe solutions](https://github.com/cameon8868/TryHackMe)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,100:0f2027&height=120&section=footer" width="100%" alt="" />
