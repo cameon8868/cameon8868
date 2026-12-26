@@ -17,10 +17,10 @@
   <a href="https://leetcode.com/u/cameon8868/">
     <img src="https://img.shields.io/badge/LeetCode-cameon8868-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode: cameon8868" />
   </a>
-<a href="https://tryhackme.com/p/cammeonn">
-  <img src="https://img.shields.io/badge/TryHackMe-cammeonn-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe: cammeonn" />
-</a>
-  <a href="https://codeforces.com/profile/cammeonn">
+  <a href="https://tryhackme.com/p/cammeonn">
+    <img src="https://img.shields.io/badge/TryHackMe-cammeonn-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe: cammeonn" />
+  </a>
+  <a href="https://codeforces.com/profile/ggca">
     <img src="https://img.shields.io/badge/Codeforces-ggca-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces: ggca" />
   </a>
 </p>
@@ -66,7 +66,7 @@ I'm a **full-stack developer** interested in **cybersecurity**. I build web appl
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Spring_Boot-3.x-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot 3.x" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white" alt="Thymeleaf" />
 </p>
@@ -80,7 +80,7 @@ I'm a **full-stack developer** interested in **cybersecurity**. I build web appl
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=cameon8868&theme=blueberry&hide_border=false" alt="GitHub contribution streak" />
   <br />
-  <img src="https://github-readme-stats.vercel.app/api?username=cameon8868&theme=blueberry&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api?username=cameon8868&theme=blueberry&hide_border=false" alt="GitHub statistics" />
 </p>
 
 ## 🧩 LeetCode
@@ -106,13 +106,15 @@ I'm a **full-stack developer** interested in **cybersecurity**. I build web appl
 [View my Codeforces solutions](https://github.com/cameon8868/codeforces)
 
 ## 🕵️ TryHackMe
+
 <p align="center">
   <a href="https://tryhackme.com/p/cammeonn">
-    <img src="https://cdn-images.tryhackme.com/public-profile/cammeonn/badge-dark-e27c914820bf.png" alt="Профиль TryHackMe cammeonn (текущий аккаунт)" width="400">
+    <img
+      src="https://cdn-images.tryhackme.com/public-profile/cammeonn/badge-dark-e27c914820bf.png"
+      alt="TryHackMe profile: cammeonn"
+      width="400"
+    />
   </a>
-  <br>
 </p>
 
 [View my TryHackMe solutions](https://github.com/cameon8868/TryHackMe)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,100:0f2027&height=120&section=footer" width="100%" alt="" />
