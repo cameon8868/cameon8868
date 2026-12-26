@@ -106,21 +106,11 @@ I'm a **full-stack developer** interested in **cybersecurity**. I build web appl
 [View my Codeforces solutions](https://github.com/cameon8868/codeforces)
 
 ## 🕵️ TryHackMe
-
-<p align="center">
-  <a href="https://tryhackme.com/p/ggca">
-    <img src="https://cdn-images.tryhackme.com/public-profile/ggca/badge-dark-35a1b94b9b62.png" alt="Профиль TryHackMe ggca (аккаунт заблокирован)" width="400">
-  </a>
-  <br>
-  Previous account (banned)
-</p>
-
 <p align="center">
   <a href="https://tryhackme.com/p/cammeonn">
     <img src="https://cdn-images.tryhackme.com/public-profile/cammeonn/badge-dark-e27c914820bf.png" alt="Профиль TryHackMe cammeonn (текущий аккаунт)" width="400">
   </a>
   <br>
-  Current account
 </p>
 
 [View my TryHackMe solutions](https://github.com/cameon8868/TryHackMe)
