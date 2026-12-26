@@ -109,7 +109,7 @@ I'm a **full-stack developer** interested in **cybersecurity**. I build web appl
 
 <p align="center">
   <a href="https://tryhackme.com/p/ggca">
-    <img src="https://cdn-images.tryhackme.com/public-profile/ggca/badge-dark-0cd9a5a3c2a1.png" alt="TryHackMe badge for ggca" width="400" />
+    <img src="https://cdn-images.tryhackme.com/public-profile/ggca/badge-dark-35a1b94b9b62.png" alt="ggca's TryHackMe badge." width="400">
   </a>
 </p>
 
