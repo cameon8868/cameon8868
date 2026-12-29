@@ -37,7 +37,7 @@ I'm a **full-stack developer** interested in **cybersecurity**. I build web appl
 ## 🛠️ Tech stack
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,js,nodejs,cpp,py,postgres,linux,git,html,css,kali,docker,powershell,vscode&perline=8" alt="Java, JavaScript, Node.js, C++, Python, PostgreSQL, Linux, Git, HTML, CSS, Kali Linux, Docker, PowerShell, and VS Code" />
+<img src="https://skillicons.dev/icons?i=java,js,nodejs,cpp,py,postgres,linux,git,html,css,kali,docker,powershell,vscode&perline=7" alt="Java, JavaScript, Node.js, C++, Python, PostgreSQL, Linux, Git, HTML, CSS, Kali Linux, Docker, PowerShell, and VS Code" />
 </p>
 
 ## 🔒 Security interests
