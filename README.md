@@ -9,7 +9,7 @@
 <p align="center">
   <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF9C&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;Cybersecurity+Enthusiast;Building+secure+software"
-    alt="Full-Stack Developer · Cybersecurity Enthusiast · Building secure software"
+    alt="Full-Stack Developer · Cybersecurity Enthusiast"
   />
 </p>
 
